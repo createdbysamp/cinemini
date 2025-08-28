@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CineMini")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c2328a66f127db480798ff9d8b37a2ff1ec9d3ca")]
 [assembly: System.Reflection.AssemblyProductAttribute("CineMini")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CineMini")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
